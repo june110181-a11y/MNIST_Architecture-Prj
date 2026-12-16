@@ -15,7 +15,7 @@ AI 모델 및 기능 요구사항(Functional Requirements)
 | Supported Model | 데이터5 | MLP |
 | Input Specification | 데이터5 | 28x28, Grayscale |
 | Output Specification | 데이터5 | 10 Class(0~9) |
-| Accuracy | 데이터5 | 95%($\pm 1%$)  |
+| Accuracy | 데이터5 | 95%($\pm 1$%)  |
 
 
 
